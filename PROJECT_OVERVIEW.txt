@@ -1,0 +1,7 @@
+Production Scheduling Optimization System
+
+Flowchart modules: Authentication & Role Management -> Order & Capacity Management -> Completion Time Prediction Engine -> Schedule Optimization Service -> Analytics Dashboard -> Output/Dashboard.
+
+Stack: Python, Streamlit, Pandas, NumPy, Scikit-learn, Plotly, SQLite.
+Run: python -m pip install -r requirements.txt && python -m streamlit run app.py
+Limitations: synthetic model data; heuristic scheduler; shift window simplified; local academic authentication only.
